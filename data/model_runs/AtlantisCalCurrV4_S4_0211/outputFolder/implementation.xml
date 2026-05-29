@@ -1,0 +1,309 @@
+<?xml version="1.0"?>
+<AtlantisManagementImplementation>
+  <AttributeSubGroup AttributeGroupName="Fishing_Catchability_Change" AttributeDescription="Changes in catchability through time">
+    <Attribute AttributeName="NumTACChanges" AttributeDescription="Number of changes of fishing catchability." AttributeType="IntegerArray" ArrayLength="54">
+      <GroupValue GroupName="FDP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FPO" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FVV" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SHC" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="YEL" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FBP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FDD" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FDC" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FDO" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="DAR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FDF" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FDE" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FDS" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BOC" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="POP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FDB" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SHR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FMM" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FMN" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FVD" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="ARR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="PET" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FVS" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FVT" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FPL" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="JAC" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FPS" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SAR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="ANC" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="HER" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FVB" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SHD" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SHB" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="DOG" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SHP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SSK" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="PIN" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="CSL" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="HSL" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="REP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="WHB" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="GRA" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="WHT" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="ORC" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="WHS" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="WDG" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="FVO" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SB" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BC" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BD" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="TCR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BCR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BFD" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SCR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BFS" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BFF" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BG" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="NUR" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="PSP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="PWN" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BMD" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BMS" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BML" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="DUN" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="CEP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="MSQ" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="HSQ" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BRF" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="ALB" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BLF" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="SHM" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="BP" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+      <GroupValue GroupName="ZL" AttributeValue="0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0"/>
+    </Attribute>
+    <Attribute AttributeName="ChangeStart" AttributeDescription="Arrays to indicate when each change in catchability begins (days from run start).&#10;There must be as many entries in this array as the MAXIMUM number of changes in catchability across all groups (e.g. if the highest number of changes for a single fishery by a single group is 6 then there must be 6 entries etc)." AttributeUnits="d" AttributeType="IntegerArray" ArrayLength="">
+      <GroupValue GroupName="FDP" AttributeValue="0"/>
+      <GroupValue GroupName="FPO" AttributeValue="0"/>
+      <GroupValue GroupName="FVV" AttributeValue="0"/>
+      <GroupValue GroupName="SHC" AttributeValue="0"/>
+      <GroupValue GroupName="YEL" AttributeValue="0"/>
+      <GroupValue GroupName="BRF" AttributeValue="0"/>
+      <GroupValue GroupName="FBP" AttributeValue="0"/>
+      <GroupValue GroupName="FDD" AttributeValue="0"/>
+      <GroupValue GroupName="FDC" AttributeValue="0"/>
+      <GroupValue GroupName="FDO" AttributeValue="0"/>
+      <GroupValue GroupName="DAR" AttributeValue="0"/>
+      <GroupValue GroupName="FDF" AttributeValue="0"/>
+      <GroupValue GroupName="FDE" AttributeValue="0"/>
+      <GroupValue GroupName="FDS" AttributeValue="0"/>
+      <GroupValue GroupName="BOC" AttributeValue="0"/>
+      <GroupValue GroupName="POP" AttributeValue="0"/>
+      <GroupValue GroupName="FDB" AttributeValue="0"/>
+      <GroupValue GroupName="SHR" AttributeValue="0"/>
+      <GroupValue GroupName="FMM" AttributeValue="0"/>
+      <GroupValue GroupName="FMN" AttributeValue="0"/>
+      <GroupValue GroupName="FVD" AttributeValue="0"/>
+      <GroupValue GroupName="ARR" AttributeValue="0"/>
+      <GroupValue GroupName="PET" AttributeValue="0"/>
+      <GroupValue GroupName="FVS" AttributeValue="0"/>
+      <GroupValue GroupName="FVT" AttributeValue="0"/>
+      <GroupValue GroupName="ALB" AttributeValue="0"/>
+      <GroupValue GroupName="BLF" AttributeValue="0"/>
+      <GroupValue GroupName="FPL" AttributeValue="0"/>
+      <GroupValue GroupName="JAC" AttributeValue="0"/>
+      <GroupValue GroupName="FPS" AttributeValue="0"/>
+      <GroupValue GroupName="SAR" AttributeValue="0"/>
+      <GroupValue GroupName="ANC" AttributeValue="0"/>
+      <GroupValue GroupName="HER" AttributeValue="0"/>
+      <GroupValue GroupName="FVB" AttributeValue="0"/>
+      <GroupValue GroupName="SHD" AttributeValue="0"/>
+      <GroupValue GroupName="SHB" AttributeValue="0"/>
+      <GroupValue GroupName="DOG" AttributeValue="0"/>
+      <GroupValue GroupName="SHM" AttributeValue="0"/>
+      <GroupValue GroupName="SHP" AttributeValue="0"/>
+      <GroupValue GroupName="SSK" AttributeValue="0"/>
+      <GroupValue GroupName="PIN" AttributeValue="0"/>
+      <GroupValue GroupName="CSL" AttributeValue="0"/>
+      <GroupValue GroupName="HSL" AttributeValue="0"/>
+      <GroupValue GroupName="REP" AttributeValue="0"/>
+      <GroupValue GroupName="WHB" AttributeValue="0"/>
+      <GroupValue GroupName="GRA" AttributeValue="0"/>
+      <GroupValue GroupName="WHT" AttributeValue="0"/>
+      <GroupValue GroupName="ORC" AttributeValue="0"/>
+      <GroupValue GroupName="WHS" AttributeValue="0"/>
+      <GroupValue GroupName="WDG" AttributeValue="0"/>
+      <GroupValue GroupName="FVO" AttributeValue="0"/>
+      <GroupValue GroupName="BP" AttributeValue="0"/>
+      <GroupValue GroupName="SB" AttributeValue="0"/>
+      <GroupValue GroupName="SP" AttributeValue="0"/>
+      <GroupValue GroupName="BC" AttributeValue="0"/>
+      <GroupValue GroupName="BD" AttributeValue="0"/>
+      <GroupValue GroupName="TCR" AttributeValue="0"/>
+      <GroupValue GroupName="BCR" AttributeValue="0"/>
+      <GroupValue GroupName="BFD" AttributeValue="0"/>
+      <GroupValue GroupName="SCR" AttributeValue="0"/>
+      <GroupValue GroupName="BFS" AttributeValue="0"/>
+      <GroupValue GroupName="BFF" AttributeValue="0"/>
+      <GroupValue GroupName="BG" AttributeValue="0"/>
+      <GroupValue GroupName="NUR" AttributeValue="0"/>
+      <GroupValue GroupName="PSP" AttributeValue="0"/>
+      <GroupValue GroupName="PWN" AttributeValue="0"/>
+      <GroupValue GroupName="BMD" AttributeValue="0"/>
+      <GroupValue GroupName="BMS" AttributeValue="0"/>
+      <GroupValue GroupName="BML" AttributeValue="0"/>
+      <GroupValue GroupName="DUN" AttributeValue="0"/>
+      <GroupValue GroupName="CEP" AttributeValue="0"/>
+      <GroupValue GroupName="MSQ" AttributeValue="0"/>
+      <GroupValue GroupName="HSQ" AttributeValue="0"/>
+      <GroupValue GroupName="ZL" AttributeValue="0"/>
+    </Attribute>
+    <Attribute AttributeName="ChangePeriod" AttributeDescription="Arrays to indicate period over which change in catchability occurs (days). &#10;There must be as many entries in this array as the MAXIMUM number of changes in catchability across all groups." AttributeUnits="d" AttributeType="IntegerArray" ArrayLength="">
+      <GroupValue GroupName="FDP" AttributeValue="0"/>
+      <GroupValue GroupName="FPO" AttributeValue="0"/>
+      <GroupValue GroupName="FVV" AttributeValue="0"/>
+      <GroupValue GroupName="SHC" AttributeValue="0"/>
+      <GroupValue GroupName="YEL" AttributeValue="0"/>
+      <GroupValue GroupName="BRF" AttributeValue="0"/>
+      <GroupValue GroupName="FBP" AttributeValue="0"/>
+      <GroupValue GroupName="FDD" AttributeValue="0"/>
+      <GroupValue GroupName="FDC" AttributeValue="0"/>
+      <GroupValue GroupName="FDO" AttributeValue="0"/>
+      <GroupValue GroupName="DAR" AttributeValue="0"/>
+      <GroupValue GroupName="FDF" AttributeValue="0"/>
+      <GroupValue GroupName="FDE" AttributeValue="0"/>
+      <GroupValue GroupName="FDS" AttributeValue="0"/>
+      <GroupValue GroupName="BOC" AttributeValue="0"/>
+      <GroupValue GroupName="POP" AttributeValue="0"/>
+      <GroupValue GroupName="FDB" AttributeValue="0"/>
+      <GroupValue GroupName="SHR" AttributeValue="0"/>
+      <GroupValue GroupName="FMM" AttributeValue="0"/>
+      <GroupValue GroupName="FMN" AttributeValue="0"/>
+      <GroupValue GroupName="FVD" AttributeValue="0"/>
+      <GroupValue GroupName="ARR" AttributeValue="0"/>
+      <GroupValue GroupName="PET" AttributeValue="0"/>
+      <GroupValue GroupName="FVS" AttributeValue="0"/>
+      <GroupValue GroupName="FVT" AttributeValue="0"/>
+      <GroupValue GroupName="ALB" AttributeValue="0"/>
+      <GroupValue GroupName="BLF" AttributeValue="0"/>
+      <GroupValue GroupName="FPL" AttributeValue="0"/>
+      <GroupValue GroupName="JAC" AttributeValue="0"/>
+      <GroupValue GroupName="FPS" AttributeValue="0"/>
+      <GroupValue GroupName="SAR" AttributeValue="0"/>
+      <GroupValue GroupName="ANC" AttributeValue="0"/>
+      <GroupValue GroupName="HER" AttributeValue="0"/>
+      <GroupValue GroupName="FVB" AttributeValue="0"/>
+      <GroupValue GroupName="SHD" AttributeValue="0"/>
+      <GroupValue GroupName="SHB" AttributeValue="0"/>
+      <GroupValue GroupName="DOG" AttributeValue="0"/>
+      <GroupValue GroupName="SHM" AttributeValue="0"/>
+      <GroupValue GroupName="SHP" AttributeValue="0"/>
+      <GroupValue GroupName="SSK" AttributeValue="0"/>
+      <GroupValue GroupName="PIN" AttributeValue="0"/>
+      <GroupValue GroupName="CSL" AttributeValue="0"/>
+      <GroupValue GroupName="HSL" AttributeValue="0"/>
+      <GroupValue GroupName="REP" AttributeValue="0"/>
+      <GroupValue GroupName="WHB" AttributeValue="0"/>
+      <GroupValue GroupName="GRA" AttributeValue="0"/>
+      <GroupValue GroupName="WHT" AttributeValue="0"/>
+      <GroupValue GroupName="ORC" AttributeValue="0"/>
+      <GroupValue GroupName="WHS" AttributeValue="0"/>
+      <GroupValue GroupName="WDG" AttributeValue="0"/>
+      <GroupValue GroupName="FVO" AttributeValue="0"/>
+      <GroupValue GroupName="BP" AttributeValue="0"/>
+      <GroupValue GroupName="SB" AttributeValue="0"/>
+      <GroupValue GroupName="SP" AttributeValue="0"/>
+      <GroupValue GroupName="BC" AttributeValue="0"/>
+      <GroupValue GroupName="BD" AttributeValue="0"/>
+      <GroupValue GroupName="TCR" AttributeValue="0"/>
+      <GroupValue GroupName="BCR" AttributeValue="0"/>
+      <GroupValue GroupName="BFD" AttributeValue="0"/>
+      <GroupValue GroupName="SCR" AttributeValue="0"/>
+      <GroupValue GroupName="BFS" AttributeValue="0"/>
+      <GroupValue GroupName="BFF" AttributeValue="0"/>
+      <GroupValue GroupName="BG" AttributeValue="0"/>
+      <GroupValue GroupName="NUR" AttributeValue="0"/>
+      <GroupValue GroupName="PSP" AttributeValue="0"/>
+      <GroupValue GroupName="PWN" AttributeValue="0"/>
+      <GroupValue GroupName="BMD" AttributeValue="0"/>
+      <GroupValue GroupName="BMS" AttributeValue="0"/>
+      <GroupValue GroupName="BML" AttributeValue="0"/>
+      <GroupValue GroupName="DUN" AttributeValue="0"/>
+      <GroupValue GroupName="CEP" AttributeValue="0"/>
+      <GroupValue GroupName="MSQ" AttributeValue="0"/>
+      <GroupValue GroupName="HSQ" AttributeValue="0"/>
+      <GroupValue GroupName="ZL" AttributeValue="0"/>
+    </Attribute>
+    <Attribute AttributeName="ChangeMult" AttributeDescription="Arrays to indicate new level of catchability for that group. &#10;It a a multiplication factor relative to the original level of catchability. There must be as many entries in this array as the MAXIMUM number of changes in catchability across all groups." AttributeType="FloatArray" ArrayLength="">
+      <GroupValue GroupName="FDP" AttributeValue="1"/>
+      <GroupValue GroupName="FPO" AttributeValue="1"/>
+      <GroupValue GroupName="FVV" AttributeValue="1"/>
+      <GroupValue GroupName="SHC" AttributeValue="1"/>
+      <GroupValue GroupName="YEL" AttributeValue="1"/>
+      <GroupValue GroupName="BRF" AttributeValue="1"/>
+      <GroupValue GroupName="FBP" AttributeValue="1"/>
+      <GroupValue GroupName="FDD" AttributeValue="1"/>
+      <GroupValue GroupName="FDC" AttributeValue="1"/>
+      <GroupValue GroupName="FDO" AttributeValue="1"/>
+      <GroupValue GroupName="DAR" AttributeValue="1"/>
+      <GroupValue GroupName="FDF" AttributeValue="1"/>
+      <GroupValue GroupName="FDE" AttributeValue="1"/>
+      <GroupValue GroupName="FDS" AttributeValue="1"/>
+      <GroupValue GroupName="BOC" AttributeValue="1"/>
+      <GroupValue GroupName="POP" AttributeValue="1"/>
+      <GroupValue GroupName="FDB" AttributeValue="1"/>
+      <GroupValue GroupName="SHR" AttributeValue="1"/>
+      <GroupValue GroupName="FMM" AttributeValue="1"/>
+      <GroupValue GroupName="FMN" AttributeValue="1"/>
+      <GroupValue GroupName="FVD" AttributeValue="1"/>
+      <GroupValue GroupName="ARR" AttributeValue="1"/>
+      <GroupValue GroupName="PET" AttributeValue="1"/>
+      <GroupValue GroupName="FVS" AttributeValue="1"/>
+      <GroupValue GroupName="FVT" AttributeValue="1"/>
+      <GroupValue GroupName="ALB" AttributeValue="1"/>
+      <GroupValue GroupName="BLF" AttributeValue="1"/>
+      <GroupValue GroupName="FPL" AttributeValue="1"/>
+      <GroupValue GroupName="JAC" AttributeValue="1"/>
+      <GroupValue GroupName="FPS" AttributeValue="1"/>
+      <GroupValue GroupName="SAR" AttributeValue="1"/>
+      <GroupValue GroupName="ANC" AttributeValue="1"/>
+      <GroupValue GroupName="HER" AttributeValue="1"/>
+      <GroupValue GroupName="FVB" AttributeValue="1"/>
+      <GroupValue GroupName="SHD" AttributeValue="1"/>
+      <GroupValue GroupName="SHB" AttributeValue="1"/>
+      <GroupValue GroupName="DOG" AttributeValue="1"/>
+      <GroupValue GroupName="SHM" AttributeValue="1"/>
+      <GroupValue GroupName="SHP" AttributeValue="1"/>
+      <GroupValue GroupName="SSK" AttributeValue="1"/>
+      <GroupValue GroupName="PIN" AttributeValue="1"/>
+      <GroupValue GroupName="CSL" AttributeValue="1"/>
+      <GroupValue GroupName="HSL" AttributeValue="1"/>
+      <GroupValue GroupName="REP" AttributeValue="1"/>
+      <GroupValue GroupName="WHB" AttributeValue="1"/>
+      <GroupValue GroupName="GRA" AttributeValue="1"/>
+      <GroupValue GroupName="WHT" AttributeValue="1"/>
+      <GroupValue GroupName="ORC" AttributeValue="1"/>
+      <GroupValue GroupName="WHS" AttributeValue="1"/>
+      <GroupValue GroupName="WDG" AttributeValue="1"/>
+      <GroupValue GroupName="FVO" AttributeValue="1"/>
+      <GroupValue GroupName="BP" AttributeValue="1"/>
+      <GroupValue GroupName="SB" AttributeValue="1"/>
+      <GroupValue GroupName="SP" AttributeValue="1"/>
+      <GroupValue GroupName="BC" AttributeValue="1"/>
+      <GroupValue GroupName="BD" AttributeValue="1"/>
+      <GroupValue GroupName="TCR" AttributeValue="1"/>
+      <GroupValue GroupName="BCR" AttributeValue="1"/>
+      <GroupValue GroupName="BFD" AttributeValue="1"/>
+      <GroupValue GroupName="SCR" AttributeValue="1"/>
+      <GroupValue GroupName="BFS" AttributeValue="1"/>
+      <GroupValue GroupName="BFF" AttributeValue="1"/>
+      <GroupValue GroupName="BG" AttributeValue="1"/>
+      <GroupValue GroupName="NUR" AttributeValue="1"/>
+      <GroupValue GroupName="PSP" AttributeValue="1"/>
+      <GroupValue GroupName="PWN" AttributeValue="1"/>
+      <GroupValue GroupName="BMD" AttributeValue="1"/>
+      <GroupValue GroupName="BMS" AttributeValue="1"/>
+      <GroupValue GroupName="BML" AttributeValue="1"/>
+      <GroupValue GroupName="DUN" AttributeValue="1"/>
+      <GroupValue GroupName="CEP" AttributeValue="1"/>
+      <GroupValue GroupName="MSQ" AttributeValue="1"/>
+      <GroupValue GroupName="HSQ" AttributeValue="1"/>
+      <GroupValue GroupName="ZL" AttributeValue="1"/>
+    </Attribute>
+  </AttributeSubGroup>
+</AtlantisManagementImplementation>

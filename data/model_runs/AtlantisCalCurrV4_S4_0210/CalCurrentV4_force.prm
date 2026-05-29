@@ -1,0 +1,367 @@
+# PC Version (created by Beth Fulton and Adam Davidson)
+#
+#-----------
+#  Update from v 6520 to 6599, Isaac Dec 20 2021
+use_pollutantfiles 0   
+
+use_move_entries 1  # use forced spatial distributions imported as NC files. See bottom of this file. 
+
+#------
+# Hydrodynamic files - this is for 1991 to 1994, but 1991 and 1992 are
+# faked from 1993 data.
+# input directories  
+
+ts_on_hydro_time 0
+
+nhdfiles 1
+hd0.name ../oceanography/CalCurrent_GLORYS_IPSL_hydro_2013_Nov22.nc
+#hd0.name ../oceanography/CalCurrent_GLORYS_IPSL_hydro_2013-2099_Nov22.nc
+
+# Bottom stress
+# BottomStress inputs/stress/stress.nc
+# BottomStress inputs/stress/nxstress.nc
+
+#############################################
+# Point source/sink lists
+npointss 0
+
+##########################################
+# Rain and evaporation
+Precipitation meteor/times1.6.nc
+Evaporation   meteor/84-95.nc
+
+# Solar time series data file
+Solar_radiation solar.ts
+Solar_radiation_rewind 1
+
+# Temperature time series data file
+use_tempfiles 1
+temp_rewind 1 
+# The number of temperature input files 
+ntempfiles 1 
+Temperature0.name ../oceanography/CalCurrent_GLORYS_IPSL_temperature_2013.nc
+#Temperature0.name ../oceanography/CalCurrent_GLORYS_IPSL_temperature_2013-2099.nc
+
+# Salinity time series data file
+use_saltfiles 1
+salt_rewind 1 
+# The number of salinity files 
+nsaltfiles 1
+Salinity0.name ../oceanography/CalCurrent_GLORYS_IPSL_salinity_2013.nc
+#Salinity0.name ../oceanography/CalCurrent_GLORYS_IPSL_salinity_2013-2099.nc
+
+
+# Recruitment_time_series
+
+# Recruitment_enviro_forcing
+#Recruitment_enviro_forcing ../recruitment/recruitment_forcing_input_ipsl.ts
+
+# pH files
+use_phFiles 0
+npHfiles 0
+
+
+
+#############################################
+# Historical catch lists - nCatchts is the number of time series to be loaded and
+# typeCatchts is whether or not the data is to be interpolated (0) by the model
+# or just use previous record (1)
+nCatchts 0
+typeCatchts 1
+
+
+
+#############################################
+# Historical discard lists
+nDiscardts 0
+typeDiscardts 0
+
+#############################################
+# Residual lists - on market fish prices
+nResidualsts 0
+typeResidualsts 0
+
+#############################################
+# Economic statistics - GDP and fuel costs
+nEconts 0
+typeEconts 0
+
+##############################################
+# MPA (spatial management) files for cases where change through time
+# Same format as Catchts above
+nMPAts 0
+typeMPAts 0
+
+# Frequency of inputs.ts and exports.ts output.
+inputs_tout 1 day
+
+use_VertMixFiles 0
+
+##################################################
+### Forced Species Distributions that vary over years (as .NC inputs)
+# See Atlantis User Manual page 85. "Forcing species distributions"
+
+# At top of this file, we have set "use_move_entries 1""  # use forced spatial distributions imported as NC files. See bottom of this file. 
+
+
+nforceMoveGroups 83
+MoveGroupCodes 83
+FDP_stage_0
+FDP_stage_1
+FDO_stage_0
+FDO_stage_1
+FDS_stage_0
+FDS_stage_1
+FMM_stage_0
+FMM_stage_1
+FMN_stage_0
+FMN_stage_1
+FPO_stage_0
+FPO_stage_1
+FVD_stage_0
+FVD_stage_1
+FVS_stage_0
+FVS_stage_1
+FVV_stage_0
+FVV_stage_1
+PET_stage_0
+PET_stage_1
+SHC_stage_0
+SHC_stage_1
+SHR_stage_0
+SHR_stage_1
+BRF_stage_0
+BRF_stage_1
+DAR_stage_0
+DAR_stage_1
+FBP_stage_0
+FBP_stage_1
+FDB_stage_0
+FDB_stage_1
+FDC_stage_0
+FDC_stage_1
+FDD_stage_0
+FDD_stage_1
+FDE_stage_0
+FDE_stage_1
+FDF_stage_0
+FDF_stage_1
+POP_stage_0
+POP_stage_1
+BOC_stage_0
+BOC_stage_1
+YEL_stage_0
+YEL_stage_1
+ARR_stage_0
+ARR_stage_1
+ANC_stage_0
+ANC_stage_1
+FPL_stage_0
+FPL_stage_1
+HER_stage_0
+HER_stage_1
+JAC_stage_0
+JAC_stage_1
+SAR_stage_0
+SAR_stage_1
+SB_stage_0
+SB_stage_1
+SP_stage_0
+SP_stage_1
+FVO_stage_0
+FVO_stage_1
+BP_stage_0
+BP_stage_1
+CSL_stage_0
+CSL_stage_1
+WHS_stage_0
+WHS_stage_1
+WHB_stage_0
+WHB_stage_1
+SHP_stage_0
+SHP_stage_1
+WHT_stage_0
+WHT_stage_1
+FVT_stage_0
+FVT_stage_1
+BLF_stage_0
+BLF_stage_1
+ALB_stage_0
+ALB_stage_1
+MSQ_stage_0
+
+#Also list the distribution nc files - 1 file per "MoveGroupCode"
+#
+# NOTE FOR NOW WE REUSE THE ADULT DISTRIBUTION, APPLYING IT TO JUVENILES AS WELL AS ADULT
+#
+FDP_stage_0_File.name ../SDMs/looped_2013/FDP_stage_0.nc
+FDP_stage_1_File.name ../SDMs/looped_2013/FDP_stage_1.nc
+FDO_stage_0_File.name ../SDMs/looped_2013/FDO_stage_0.nc
+FDO_stage_1_File.name ../SDMs/looped_2013/FDO_stage_1.nc
+FDS_stage_0_File.name ../SDMs/looped_2013/FDS_stage_0.nc
+FDS_stage_1_File.name ../SDMs/looped_2013/FDS_stage_1.nc
+FMM_stage_0_File.name ../SDMs/looped_2013/FMM_stage_0.nc
+FMM_stage_1_File.name ../SDMs/looped_2013/FMM_stage_1.nc
+FMN_stage_0_File.name ../SDMs/looped_2013/FMN_stage_0.nc
+FMN_stage_1_File.name ../SDMs/looped_2013/FMN_stage_1.nc
+FPO_stage_0_File.name ../SDMs/looped_2013/FPO_stage_0.nc
+FPO_stage_1_File.name ../SDMs/looped_2013/FPO_stage_1.nc
+FVD_stage_0_File.name ../SDMs/looped_2013/FVD_stage_0.nc
+FVD_stage_1_File.name ../SDMs/looped_2013/FVD_stage_1.nc
+FVS_stage_0_File.name ../SDMs/looped_2013/FVS_stage_0.nc
+FVS_stage_1_File.name ../SDMs/looped_2013/FVS_stage_1.nc
+FVV_stage_0_File.name ../SDMs/looped_2013/FVV_stage_0.nc
+FVV_stage_1_File.name ../SDMs/looped_2013/FVV_stage_1.nc
+PET_stage_0_File.name ../SDMs/looped_2013/PET_stage_0.nc
+PET_stage_1_File.name ../SDMs/looped_2013/PET_stage_1.nc
+SHC_stage_0_File.name ../SDMs/looped_2013/SHC_stage_0.nc
+SHC_stage_1_File.name ../SDMs/looped_2013/SHC_stage_1.nc
+SHR_stage_0_File.name ../SDMs/looped_2013/SHR_stage_0.nc
+SHR_stage_1_File.name ../SDMs/looped_2013/SHR_stage_1.nc
+BRF_stage_0_File.name ../SDMs/looped_2013/BRF_stage_0.nc
+BRF_stage_1_File.name ../SDMs/looped_2013/BRF_stage_1.nc
+DAR_stage_0_File.name ../SDMs/looped_2013/DAR_stage_0.nc
+DAR_stage_1_File.name ../SDMs/looped_2013/DAR_stage_1.nc
+FBP_stage_0_File.name ../SDMs/looped_2013/FBP_stage_0.nc
+FBP_stage_1_File.name ../SDMs/looped_2013/FBP_stage_1.nc
+FDB_stage_0_File.name ../SDMs/looped_2013/FDB_stage_0.nc
+FDB_stage_1_File.name ../SDMs/looped_2013/FDB_stage_1.nc
+FDC_stage_0_File.name ../SDMs/looped_2013/FDC_stage_0.nc
+FDC_stage_1_File.name ../SDMs/looped_2013/FDC_stage_1.nc
+FDD_stage_0_File.name ../SDMs/looped_2013/FDD_stage_0.nc
+FDD_stage_1_File.name ../SDMs/looped_2013/FDD_stage_1.nc
+FDE_stage_0_File.name ../SDMs/looped_2013/FDE_stage_0.nc
+FDE_stage_1_File.name ../SDMs/looped_2013/FDE_stage_1.nc
+FDF_stage_0_File.name ../SDMs/looped_2013/FDF_stage_0.nc
+FDF_stage_1_File.name ../SDMs/looped_2013/FDF_stage_1.nc
+POP_stage_0_File.name ../SDMs/looped_2013/POP_stage_0.nc
+POP_stage_1_File.name ../SDMs/looped_2013/POP_stage_1.nc
+BOC_stage_0_File.name ../SDMs/looped_2013/BOC_stage_0.nc
+BOC_stage_1_File.name ../SDMs/looped_2013/BOC_stage_1.nc
+YEL_stage_0_File.name ../SDMs/looped_2013/YEL_stage_0.nc
+YEL_stage_1_File.name ../SDMs/looped_2013/YEL_stage_1.nc
+ARR_stage_0_File.name ../SDMs/looped_2013/ARR_stage_0.nc
+ARR_stage_1_File.name ../SDMs/looped_2013/ARR_stage_1.nc
+ANC_stage_0_File.name ../SDMs/looped_2013/ANC_stage_0.nc
+ANC_stage_1_File.name ../SDMs/looped_2013/ANC_stage_1.nc
+FPL_stage_0_File.name ../SDMs/looped_2013/FPL_stage_0.nc
+FPL_stage_1_File.name ../SDMs/looped_2013/FPL_stage_1.nc
+HER_stage_0_File.name ../SDMs/looped_2013/HER_stage_0.nc
+HER_stage_1_File.name ../SDMs/looped_2013/HER_stage_1.nc
+JAC_stage_0_File.name ../SDMs/looped_2013/JAC_stage_0.nc
+JAC_stage_1_File.name ../SDMs/looped_2013/JAC_stage_1.nc
+SAR_stage_0_File.name ../SDMs/looped_2013/SAR_stage_0.nc
+SAR_stage_1_File.name ../SDMs/looped_2013/SAR_stage_1.nc
+SB_stage_0_File.name ../SDMs/looped_2013/SB_stage_0.nc
+SB_stage_1_File.name ../SDMs/looped_2013/SB_stage_1.nc
+SP_stage_0_File.name ../SDMs/looped_2013/SP_stage_0.nc
+SP_stage_1_File.name ../SDMs/looped_2013/SP_stage_1.nc
+FVO_stage_0_File.name ../SDMs/looped_2013/FVO_stage_0.nc
+FVO_stage_1_File.name ../SDMs/looped_2013/FVO_stage_1.nc
+BP_stage_0_File.name ../SDMs/looped_2013/BP_stage_0.nc
+BP_stage_1_File.name ../SDMs/looped_2013/BP_stage_1.nc
+CSL_stage_0_File.name ../SDMs/looped_2013/CSL_stage_0.nc
+CSL_stage_1_File.name ../SDMs/looped_2013/CSL_stage_1.nc
+WHS_stage_0_File.name ../SDMs/looped_2013/WHS_stage_0.nc
+WHS_stage_1_File.name ../SDMs/looped_2013/WHS_stage_1.nc
+WHB_stage_0_File.name ../SDMs/looped_2013/WHB_stage_0.nc
+WHB_stage_1_File.name ../SDMs/looped_2013/WHB_stage_1.nc
+SHP_stage_0_File.name ../SDMs/looped_2013/SHP_stage_0.nc
+SHP_stage_1_File.name ../SDMs/looped_2013/SHP_stage_1.nc
+WHT_stage_0_File.name ../SDMs/looped_2013/WHT_stage_0.nc
+WHT_stage_1_File.name ../SDMs/looped_2013/WHT_stage_1.nc
+FVT_stage_0_File.name ../SDMs/looped_2013/FVT_stage_0.nc
+FVT_stage_1_File.name ../SDMs/looped_2013/FVT_stage_1.nc
+BLF_stage_0_File.name ../SDMs/looped_2013/BLF_stage_0.nc
+BLF_stage_1_File.name ../SDMs/looped_2013/BLF_stage_1.nc
+ALB_stage_0_File.name ../SDMs/looped_2013/ALB_stage_0.nc
+ALB_stage_1_File.name ../SDMs/looped_2013/ALB_stage_1.nc
+MSQ_stage_0_File.name ../SDMs/looped_2013/MSQ_stage_0.nc
+
+
+#You must also provide the starting time for using the forcing (so
+#it does not have to start on day 0 of the model simulation)
+
+FDP_stage_0_tstart 0
+FDP_stage_1_tstart 0
+FDO_stage_0_tstart 0
+FDO_stage_1_tstart 0
+FDS_stage_0_tstart 0
+FDS_stage_1_tstart 0
+FMM_stage_0_tstart 0
+FMM_stage_1_tstart 0
+FMN_stage_0_tstart 0
+FMN_stage_1_tstart 0
+FPO_stage_0_tstart 0
+FPO_stage_1_tstart 0
+FVD_stage_0_tstart 0
+FVD_stage_1_tstart 0
+FVS_stage_0_tstart 0
+FVS_stage_1_tstart 0
+FVV_stage_0_tstart 0
+FVV_stage_1_tstart 0
+PET_stage_0_tstart 0
+PET_stage_1_tstart 0
+SHC_stage_0_tstart 0
+SHC_stage_1_tstart 0
+SHR_stage_0_tstart 0
+SHR_stage_1_tstart 0
+BRF_stage_0_tstart 0
+BRF_stage_1_tstart 0
+DAR_stage_0_tstart 0
+DAR_stage_1_tstart 0
+FBP_stage_0_tstart 0
+FBP_stage_1_tstart 0
+FDB_stage_0_tstart 0
+FDB_stage_1_tstart 0
+FDC_stage_0_tstart 0
+FDC_stage_1_tstart 0
+FDD_stage_0_tstart 0
+FDD_stage_1_tstart 0
+FDE_stage_0_tstart 0
+FDE_stage_1_tstart 0
+FDF_stage_0_tstart 0
+FDF_stage_1_tstart 0
+POP_stage_0_tstart 0
+POP_stage_1_tstart 0
+BOC_stage_0_tstart 0
+BOC_stage_1_tstart 0
+YEL_stage_0_tstart 0
+YEL_stage_1_tstart 0
+ARR_stage_0_tstart 0
+ARR_stage_1_tstart 0
+ANC_stage_0_tstart 0
+ANC_stage_1_tstart 0
+FPL_stage_0_tstart 0
+FPL_stage_1_tstart 0
+HER_stage_0_tstart 0
+HER_stage_1_tstart 0
+JAC_stage_0_tstart 0
+JAC_stage_1_tstart 0
+SAR_stage_0_tstart 0
+SAR_stage_1_tstart 0
+SB_stage_0_tstart 0
+SB_stage_1_tstart 0
+SP_stage_0_tstart 0
+SP_stage_1_tstart 0
+FVO_stage_0_tstart 0
+FVO_stage_1_tstart 0
+BP_stage_0_tstart 0
+BP_stage_1_tstart 0
+CSL_stage_0_tstart 0
+CSL_stage_1_tstart 0
+WHS_stage_0_tstart 0
+WHS_stage_1_tstart 0
+WHB_stage_0_tstart 0
+WHB_stage_1_tstart 0
+SHP_stage_0_tstart 0
+SHP_stage_1_tstart 0
+WHT_stage_0_tstart 0
+WHT_stage_1_tstart 0
+FVT_stage_0_tstart 0
+FVT_stage_1_tstart 0
+BLF_stage_0_tstart 0
+BLF_stage_1_tstart 0
+ALB_stage_0_tstart 0
+ALB_stage_1_tstart 0
+MSQ_stage_0_tstart 0

@@ -1,0 +1,381 @@
+<?xml version="1.0"?>
+<AttributeGroup AttributeGroupName="AtlantisFisheries">
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="midwcCEP"/>
+    <Attribute AttributeName="Index" AttributeValue="1"/>
+    <Attribute AttributeName="Name" AttributeValue="Generic"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="jigCEP"/>
+    <Attribute AttributeName="Index" AttributeValue="2"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicSanDiego"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="midwcFP"/>
+    <Attribute AttributeName="Index" AttributeValue="3"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsLA"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dredgeBFS"/>
+    <Attribute AttributeName="Index" AttributeValue="4"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsSantaBarbara"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="netFD"/>
+    <Attribute AttributeName="Index" AttributeValue="5"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsMonterey"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="netSH"/>
+    <Attribute AttributeName="Index" AttributeValue="6"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsSanFrancisco"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="plineFVO"/>
+    <Attribute AttributeName="Index" AttributeValue="7"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsColumbiaOregon"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="pseineFVO"/>
+    <Attribute AttributeName="Index" AttributeValue="8"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsColumbiaWashington"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="pseineFP"/>
+    <Attribute AttributeName="Index" AttributeValue="9"/>
+    <Attribute AttributeName="Name" AttributeValue="NWAGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="trapBMS"/>
+    <Attribute AttributeName="Index" AttributeValue="10"/>
+    <Attribute AttributeName="Name" AttributeValue="SWAGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="trapFD"/>
+    <Attribute AttributeName="Index" AttributeValue="11"/>
+    <Attribute AttributeName="Name" AttributeValue="AstoriaGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dtrawlBMS"/>
+    <Attribute AttributeName="Index" AttributeValue="12"/>
+    <Attribute AttributeName="Name" AttributeValue="TillamookGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dtrawlCEP"/>
+    <Attribute AttributeName="Index" AttributeValue="13"/>
+    <Attribute AttributeName="Name" AttributeValue="NewportGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dtrawlFD"/>
+    <Attribute AttributeName="Index" AttributeValue="14"/>
+    <Attribute AttributeName="Name" AttributeValue="CoosBayGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dtrawlFDB"/>
+    <Attribute AttributeName="Index" AttributeValue="15"/>
+    <Attribute AttributeName="Name" AttributeValue="BrookingsGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dtrawlFDO"/>
+    <Attribute AttributeName="Index" AttributeValue="16"/>
+    <Attribute AttributeName="Name" AttributeValue="CrescentCityGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="midwcFD"/>
+    <Attribute AttributeName="Index" AttributeValue="17"/>
+    <Attribute AttributeName="Name" AttributeValue="EurekaGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dseineFDB"/>
+    <Attribute AttributeName="Index" AttributeValue="18"/>
+    <Attribute AttributeName="Name" AttributeValue="FortBraggGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dlineFD"/>
+    <Attribute AttributeName="Index" AttributeValue="19"/>
+    <Attribute AttributeName="Name" AttributeValue="BodegaBayGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dlineFVS"/>
+    <Attribute AttributeName="Index" AttributeValue="20"/>
+    <Attribute AttributeName="Name" AttributeValue="SanFranciscoGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dlineSH"/>
+    <Attribute AttributeName="Index" AttributeValue="21"/>
+    <Attribute AttributeName="Name" AttributeValue="MontereyGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="diveBG"/>
+    <Attribute AttributeName="Index" AttributeValue="22"/>
+    <Attribute AttributeName="Name" AttributeValue="MorroBayGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="pseineFVS"/>
+    <Attribute AttributeName="Index" AttributeValue="23"/>
+    <Attribute AttributeName="Name" AttributeValue="SantaBarbaraGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="cullPIN"/>
+    <Attribute AttributeName="Index" AttributeValue="24"/>
+    <Attribute AttributeName="Name" AttributeValue="LosAngelesGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="REC"/>
+    <Attribute AttributeName="Index" AttributeValue="25"/>
+    <Attribute AttributeName="Name" AttributeValue="NONE"/>
+    <Attribute AttributeName="IsRec" AttributeValue="1"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="ptrawlPWN"/>
+    <Attribute AttributeName="Index" AttributeValue="26"/>
+    <Attribute AttributeName="Name" AttributeValue="SanDiegoGroundfishTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dtrawlFBP"/>
+    <Attribute AttributeName="Index" AttributeValue="27"/>
+    <Attribute AttributeName="Name" AttributeValue="Mexico"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="midwcZL"/>
+    <Attribute AttributeName="Index" AttributeValue="28"/>
+    <Attribute AttributeName="Name" AttributeValue="Canada"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="trapFDE"/>
+    <Attribute AttributeName="Index" AttributeValue="29"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsCoastalWashington"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="dlineFDE"/>
+    <Attribute AttributeName="Index" AttributeValue="30"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsSPugetSound"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="netFDE"/>
+    <Attribute AttributeName="Index" AttributeValue="31"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsNPugetSound"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="midwcPWN"/>
+    <Attribute AttributeName="Index" AttributeValue="32"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsMexico"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="mowMA"/>
+    <Attribute AttributeName="Index" AttributeValue="33"/>
+    <Attribute AttributeName="Name" AttributeValue="CoastalPelagicsCanada"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="NWAGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="34"/>
+    <Attribute AttributeName="Name" AttributeValue="NWAGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="SWAGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="35"/>
+    <Attribute AttributeName="Name" AttributeValue="SWAGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="AstoriaGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="36"/>
+    <Attribute AttributeName="Name" AttributeValue="AstoriaGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="TillamookGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="37"/>
+    <Attribute AttributeName="Name" AttributeValue="TillamookGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="NewportGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="38"/>
+    <Attribute AttributeName="Name" AttributeValue="NewportGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="CoosBayGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="39"/>
+    <Attribute AttributeName="Name" AttributeValue="CoosBayGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="BrookingsGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="40"/>
+    <Attribute AttributeName="Name" AttributeValue="BrookingsGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="CrescentCityGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="41"/>
+    <Attribute AttributeName="Name" AttributeValue="CrescentCityGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="EurekaGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="42"/>
+    <Attribute AttributeName="Name" AttributeValue="EurekaGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="FortBraggGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="43"/>
+    <Attribute AttributeName="Name" AttributeValue="FortBraggGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="BodegaBayGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="44"/>
+    <Attribute AttributeName="Name" AttributeValue="BodegaBayGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="SanFranciscoGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="45"/>
+    <Attribute AttributeName="Name" AttributeValue="SanFranciscoGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="MontereyGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="46"/>
+    <Attribute AttributeName="Name" AttributeValue="MontereyGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="MorroBayGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="47"/>
+    <Attribute AttributeName="Name" AttributeValue="MorroBayGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="SantaBarbaraGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="48"/>
+    <Attribute AttributeName="Name" AttributeValue="SantaBarbaraGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="LosAngelesGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="49"/>
+    <Attribute AttributeName="Name" AttributeValue="LosAngelesGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="SanDiegoGeneric"/>
+    <Attribute AttributeName="Index" AttributeValue="50"/>
+    <Attribute AttributeName="Name" AttributeValue="SanDiegoGeneric"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="TribalTrawl"/>
+    <Attribute AttributeName="Index" AttributeValue="51"/>
+    <Attribute AttributeName="Name" AttributeValue="TribalTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="TribalNonTrawl"/>
+    <Attribute AttributeName="Index" AttributeValue="52"/>
+    <Attribute AttributeName="Name" AttributeValue="TribalNonTrawl"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="ExtraFleetA"/>
+    <Attribute AttributeName="Index" AttributeValue="53"/>
+    <Attribute AttributeName="Name" AttributeValue="ExtraFleetA"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="Fishery" AttributeDescription="The definition of a fishery">
+    <Attribute AttributeName="Code" AttributeValue="ExtraFleetB"/>
+    <Attribute AttributeName="Index" AttributeValue="54"/>
+    <Attribute AttributeName="Name" AttributeValue="ExtraFleetB"/>
+    <Attribute AttributeName="IsRec" AttributeValue="0"/>
+    <Attribute AttributeName="NumSubFleets" AttributeValue="0"/>
+  </AttributeSubGroup>
+</AttributeGroup>

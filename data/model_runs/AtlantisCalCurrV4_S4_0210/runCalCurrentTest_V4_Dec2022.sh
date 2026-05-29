@@ -1,0 +1,1 @@
+atlantisMerged -i CalCurrentV4_Biol_8Aug2023.nc  0 -o outputCCV4_test.nc -r CalCurrentV4_run_Dec2022.prm -f CalCurrentV4_force.prm -p CalCurrentV4_physics.prm -b CalCurrentV4_Biol_Aug2023.prm  -h CalCurrentV4Harvest_noHCR.prm -e VMPA_setas_economics.prm -m CalCurrentV4Migrations_May2023.csv -s CalCurrentV4Groups_May2023.csv -q CalCurrentV4Fisheries.csv -d outputFolder 2>out14

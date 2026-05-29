@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<AttributeGroup AttributeGroupName="AtlantisMigrations">
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="FVB"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="1"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="152"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="FVB"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="1"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="152"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="PIN"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="91"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="121"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="1"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="1"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="PIN"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="91"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="121"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="PIN"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="1"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="181"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="350"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="1"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="1"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="PIN"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="1"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="181"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="350"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="WHB"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="335"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="121"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="WHB"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="335"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="121"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="GRA"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="1"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="91"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="GRA"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="1"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="91"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="GRA"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="1"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="181"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="274"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="GRA"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="1"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="181"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="274"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="ORC"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="181"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="350"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="1"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="1"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="ORC"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="181"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="350"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="1"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="1"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="FVO"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="305"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="91"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="FVO"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="305"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="91"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="ALB"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="334"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="121"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="ALB"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="334"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="121"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="BP"/>
+    <Attribute AttributeName="StartStage" AttributeValue="0"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="305"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="91"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+  <AttributeSubGroup AttributeGroupName="MigrationGroup" AttributeDescription="The defintion of a migration">
+    <Attribute AttributeName="GroupCode" AttributeValue="BP"/>
+    <Attribute AttributeName="StartStage" AttributeValue="1"/>
+    <Attribute AttributeName="MigID" AttributeValue="0"/>
+    <Attribute AttributeName="StartTofY" AttributeValue="305"/>
+    <Attribute AttributeName="EndTofY" AttributeValue="91"/>
+    <Attribute AttributeName="Leave_Period" AttributeValue="30"/>
+    <Attribute AttributeName="Return_Period" AttributeValue="30"/>
+    <Attribute AttributeName="IsAnnualMigration" AttributeValue="1"/>
+    <Attribute AttributeName="MinTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MaxTimeAway" AttributeValue="1"/>
+    <Attribute AttributeName="MigrateStockReturn" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSizeInc" AttributeValue="0"/>
+    <Attribute AttributeName="MigPropSurvive" AttributeValue="1"/>
+  </AttributeSubGroup>
+</AttributeGroup>

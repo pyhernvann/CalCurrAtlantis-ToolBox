@@ -1,0 +1,86 @@
+NetCDFName,CODE,commonName,Grouping
+Demersal_P_Fish_N,FDP,Dover sole,ADemersal
+Planktiv_O_Fish_N,FPO,Canary rockfish,ADemersal
+Pisciv_V_Fish_N,FVV,Shortbelly rockfish,ADemersal
+Shark_C_N,SHC,Cowcod,ADemersal
+Yelloweye_rockfish_N,YEL,Yelloweye rockfish,ADemersal
+Benthopel_Fish_N,FBP,Myctophids,BPelagic
+Demersal_D_Fish_N,FDD,Deep demersal fish,ADemersal
+Demersal_DC_Fish_N,FDC,Deep small rockfish,ADemersal
+Demersal_O_Fish_N,FDO,Deep large rockfish,ADemersal
+Darkblotched_rockfish_N,DAR,Darkblotched rockfish,ADemersal
+Demersal_F_Fish_N,FDF,Small flatfish,ADemersal
+Demersal_E_Fish_N,FDE,Shallow miscellaneous fish,ADemersal
+Demersal_S_Fish_N,FDS,Midwater rockfish,ADemersal
+Bocaccio_rockfish_N,BOC,Bocaccio,ADemersal
+Pacific_Ocean_Perch_N,POP,Pacific Ocean perch,BPelagic
+Demersal_B_Fish_N,FDB,Shallow small rockfish,ADemersal
+Shark_R_N,SHR,Shallow large rockfish,ADemersal
+Mesopel_M_Fish_N,FMM,Pacific hake,BPelagic
+Mesopel_N_Fish_N,FMN,Sablefish,ADemersal
+Pisciv_D_Fish_N,FVD,Large piscivorous flatfish,ADemersal
+Arrowtooth_flounder_N,ARR,Arrowtooth flounder,ADemersal
+Petrale_sole_N,PET,Petrale sole,ADemersal
+Pisciv_S_Fish_N,FVS,Large demersal predators,ADemersal
+Pisciv_T_Fish_N,FVT,Large pelagic predators,BPelagic
+Planktiv_L_Fish_N,FPL,Mackerel,BPelagic
+Jack_mackerel_N,JAC,Jack mackerel,BPelagic
+Planktiv_S_Fish_N,FPS,Small planktivorous fish,BPelagic
+Pacific_sardine_N,SAR,Sardines,BPelagic
+Anchovy_N,ANC,Anchovies,BPelagic
+Herring_N,HER,Pacific herring,BPelagic
+Pisciv_B_Fish_N,FVB,Chinook salmon,BPelagic
+Shark_D_N,SHD,Demersal sharks,CShark
+Shark_B_N,SHB,Small demersal sharks,CShark
+Spiny_dogfish_N,DOG,Spiny dogfish,CShark
+Shark_P_N,SHP,Pelagic sharks,CShark
+SkateRay_N,SSK,Skates and rays,CShark
+Pinniped_N,PIN,Pinnipeds,DMammal
+California_sea_lion_N,CSL,California sea lions,DMammal
+Harbor_seal_N,HSL,Harbor seals,DMammal
+Reptile_N,REP,Transient orcas,DMammal
+Whale_Baleen_N,WHB,Baleen whales,DMammal
+Gray_whale_N,GRA,Gray whales,DMammal
+Whale_Tooth_N,WHT,toothed Whales,DMammal
+Resident_orca_N,ORC,Resident orcas,DMammal
+Whale_Small_N,WHS,Dolphins,DMammal
+Dugong_N,WDG,Sea otters,DMammal
+Pisciv_O_Fish_N,FVO,Migrating birds,ESeabird
+Seabird_N,SB,Seabirds (pelagic feeders),ESeabird
+Penguin_N,SP,Seabirds (benthic and pelagic feeders),ESeabird
+Benthic_Carniv_N,BC,Benthic Carnivore,KInfauna
+Deposit_Feeder_N,BD,Deposit feeders,HEpibenthos
+Stony_Coral_N,TCR,Stony corals,GFilter
+Black_Coral_N,BCR,Black corals,GFilter
+Filter_Deep_N,BFD,Deep benthic filter feeder,GFilter
+Soft_Coral_N,SCR,Soft corals,GFilter
+Filter_Shallow_N,BFS,Shallow benthic filter feeders,GFilter
+Filter_Other_N,BFF,Bivalves,GFilter
+Benthic_grazer_N,BG,Benthic herbivorous grazers,HEpibenthos
+Nearshore_urchin_N,NUR,Nearshore sea urchins,HEpibenthos
+Pandalid_Shrimp_N,PSP,Pandalid shrimp,HEpibenthos
+Prawn_N2,PWN,Crangon shrimp adult,HEpibenthos
+Macrobenth_Deep_N,BMD,Sea stars moonsnail whelk,HEpibenthos
+Macrobenth_Shallow_N,BMS,Octopus,Unknown-ignore?
+Megazoobenthos_N,BML,Crabs,HEpibenthos
+Dungeness_N,DUN,Dungeness crab,HEpibenthos
+Cephalopod_N1,CEP,Squid juv,FSquid
+Market_squid_N,MSQ,Market squid,FSquid
+Humboldt_squid_N,HSQ,Humboldt squid,FSquid
+Gelat_Zoo_N,ZG,Gelatinous zooplankton,IZooplankton
+Carniv_Zoo_N,ZL,Large zooplankton,IZooplankton
+Zoo_N,ZM,Mesozooplankton,IZooplankton
+Pteropod_N,PTE,Pteropods,IZooplankton
+MicroZoo_N,ZS,Microzooplankton,IZooplankton
+Diatom_N,PL,Large phytoplankton,JPrimaryProd
+PicoPhytopl_N,PS,Small phytoplankton,JPrimaryProd
+Seagrass_N,SG,Seagrass,JPrimaryProd
+Macroalgae_N,MA,Macroalgae,JPrimaryProd
+MicroPB_N,MB,Microphytobenthos,JPrimaryProd
+Coccolithophore_N,COC,Coccolithophore,JPrimaryProd
+Sed_Bact_N,BB,Benthic bacteria,Unknown-ignore?
+Pelag_Bact_N,PB,Pelagic bacteria,Unknown-ignore?
+Meiobenth_N,BO,Meiobenthos,KInfauna
+Carrion_N,DC,Carrion,Unknown-ignore?
+Lab_Det_N,DL,Labile detritus,LDetritus
+Ref_Det_N,DR,Refractory detritus,LDetritus
