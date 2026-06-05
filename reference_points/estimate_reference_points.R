@@ -138,7 +138,7 @@ for (mult in my_HR_range){
   )
 
   write(mFC_for_harvest_prm,
-        file=paste0(reprefpt, "mFC_vector_ranges/", "mFC_range_for_refpt_HR=", mult, ".prm"), append=F)
+        file=paste0(reprefpt, "mFC_vector_ranges/", "mFC_range_for_refpt_HR=", mult, "_from_run", gsub("AtlantisCalCurrV4_","", tuned_model), ".prm"), append=F)
 
 }
 
