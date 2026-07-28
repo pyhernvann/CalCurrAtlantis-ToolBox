@@ -279,7 +279,7 @@ estB0_for_HCR <- biomass_allsc %>%
   filter(Year >=start_per_for_B0,
          Year<end_per_for_B0) %>%
   group_by(FG) %>%
-  summarize(estB0_update=mean(B, na.rm=T)/1000) ### Remember that estB0 is in tones
+  summarize(estB0_update=mean(B, na.rm=T)) ### Remember that estB0 is in tones
 
 ###-------------------------------###
 ### Reformating for .prm
