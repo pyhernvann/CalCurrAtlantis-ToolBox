@@ -6,3 +6,4 @@
 \*fishing_tuning_data/catch_per_fisheries.csv
 reference_points/mFC_vector_ranges/*
 reference_points/reference_points/ref_points_explo_outputs/*
+data/model_runs/ref_points_explo_outputs/*
