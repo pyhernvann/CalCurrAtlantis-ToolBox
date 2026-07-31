@@ -136,6 +136,7 @@ msy_HR %>%
 # somewhere, but I instead use one of the models you provided me, knowing that
 # the species that are not our CPS of interest have their mFC that are directly 
 # taken from the tuned model
+x<- "HR0.1"
 harvest_prm <- readLines(list.files(path = HR_range_out[endsWith(HR_range_out, x)], pattern = "Harvest", recursive = F, full.names = T))
 
 mFC_loc <- grep("^mFC_", harvest_prm)  
