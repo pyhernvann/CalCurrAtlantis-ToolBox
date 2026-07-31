@@ -21,7 +21,7 @@ library(tibble)
 repcalibF <- "fishing_tuning/"
 reprefpt <- "reference_points/"
 repglob <- "C:/Users/phernvan/Documents/CalCurrAtlantis-ToolBox/data/model_runs/"
-reprangeHRout <- "reference_points/ref_points_explo_outputs/"
+reprangeHRout <- "data/model_runs/ref_points_explo_outputs/"
 
 ###-------------------------------------------------------------------------###
 ### ------------- Collect outputs of the HR range explorations -----------------
