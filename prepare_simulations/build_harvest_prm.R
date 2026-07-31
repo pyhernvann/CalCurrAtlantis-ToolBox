@@ -89,9 +89,9 @@ rep_prm_out <- "prepare_simulations/formatted_prm/"
 # We define our new prm file from the reference one
 harvestprm_msy <- harvestprm
 
-cps_msy_mFC <- readLines("reference_points/final_mFC_for_simu/mFC_CPS_HRmsy_for_refpt_HR_2026-07-18.prm")
-Fref_vec <- readLines("reference_points/final_mFC_for_simu/Fref_vec_2026-07-19.prm")
-estBo_vec  <- readLines("reference_points/final_mFC_for_simu/estBo_vec_2026-07-19.prm")
+cps_msy_mFC <- readLines("reference_points/final_mFC_for_simu/mFC_CPS_HRmsy_for_refpt_HR_2026-07-31.prm")
+Fref_vec <- readLines("reference_points/final_mFC_for_simu/Fref_vec_2026-07-31.prm")
+estBo_vec  <- readLines("reference_points/final_mFC_for_simu/estBo_vec_2026-07-31.prm")
 
 ### Here, I generate the Harvest.prm files using 2 main functions, called in 
 # R/fun/modify_prm.R
@@ -264,7 +264,7 @@ harvestprm_HCRpred <- change_val_prm(prm_lines=harvestprm_HCRpred,
                                      tabfg=grp_info)
 
 write(harvestprm_HCRpred,
-      file=paste0(rep_prm_out, "CalCurrentV4Harvest_HCR_prey_BP", ".prm"), append=F) 
+      file=paste0(rep_prm_out, "CalCurrentV4Harvest_HCR_pred_BP", ".prm"), append=F) 
 
 
 #################################################
